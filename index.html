@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Music Player UI</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome (optional icons) -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="player">
+
+    <!-- ALBUM ART -->
+    <div class="cover">
+        <img src="assets/cover.jpg" alt="Album Cover">
+    </div>
+
+    <!-- SONG INFO -->
+    <div class="info">
+        <h2>Perfect</h2>
+        <p>Ed Sheeran</p>
+    </div>
+
+    <!-- PROGRESS BAR -->
+    <div class="progress-container">
+        <span>0:42</span>
+        <div class="progress-bar">
+            <div class="progress"></div>
+        </div>
+        <span>3:45</span>
+    </div>
+
+    <!-- CONTROLS -->
+    <div class="controls">
+        <button><i class="fa-solid fa-backward"></i></button>
+        <button class="play"><i class="fa-solid fa-play"></i></button>
+        <button><i class="fa-solid fa-forward"></i></button>
+    </div>
+
+    <!-- VOLUME -->
+    <div class="volume">
+        <i class="fa-solid fa-volume-high"></i>
+        <div class="volume-bar">
+            <div class="volume-level"></div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
